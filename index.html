@@ -164,8 +164,8 @@
     .hero { text-align: center; padding: 18px 8px 22px; }
     .logo {
       width: 72px; height: 72px; margin: 0 auto 18px; border-radius: 23px;
-      display: grid; place-items: center; color: #fff; font-size: 34px;
-      background: linear-gradient(145deg, #ff6d68, #ff3b36);
+      display: block;
+      object-fit: cover;
       box-shadow: 0 12px 26px var(--hero-glow);
     }
     h1 { margin: 0; font-size: 28px; letter-spacing: -.5px; }
@@ -273,7 +273,7 @@
     </div>
     <nav class="page-nav" id="page-nav" aria-label="Guide sections"></nav>
     <header class="hero">
-      <div class="logo" aria-hidden="true">⌁</div>
+      <img class="logo" src="guide_assets/icon_logo.png" alt="" aria-hidden="true">
       <h1 id="page-title">启用 Safari 扩展</h1>
       <p class="subtitle" id="page-subtitle">只需几步，即可开启广告过滤和 Safari 浏览防护。</p>
       <div class="version-note" id="version-note">Guide visuals use iOS 26. Other versions may look different; follow the menus shown on your device.</div>

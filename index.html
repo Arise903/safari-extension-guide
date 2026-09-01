@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f7f4f2">
   <meta name="description" content="Learn how to enable Ad Blocker Safari extensions and start Safari protection.">
+  <link rel="preload" as="image" href="guide_assets/step-1-page-menu-light.png">
+  <link rel="preload" as="image" href="guide_assets/step-1-page-menu.png">
   <title>启用 Safari 扩展 · 广告拦截器</title>
   <style>
     :root {
@@ -211,6 +213,30 @@
     }
     .step h2 { margin: 1px 0 7px; font-size: 17px; }
     .step p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.6; }
+    .page-menu-glyph {
+      display: inline-flex;
+      width: 30px;
+      height: 30px;
+      margin: 0 4px;
+      vertical-align: -9px;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+      background: #fff;
+      color: #2f3033;
+      box-shadow: 0 2px 8px rgba(35, 24, 21, .10);
+    }
+    .page-menu-glyph svg {
+      display: block;
+      width: 21px;
+      height: 21px;
+    }
+    .page-menu-glyph .glyph-line {
+      fill: currentColor;
+    }
+    .page-menu-glyph .glyph-extension {
+      fill: #85888d;
+    }
     .step-visual {
       display: block; width: min(100%, 250px); margin: 16px auto 0;
       border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--step-visual-shadow);
@@ -525,10 +551,71 @@
         tr: { title: 'Safari uzantılarını etkinleştirin', subtitle: 'Reklam engelleme ve Safari korumasını etkinleştirmek için birkaç adımı izleyin.', steps: [['Safari sayfa menüsünü açın', 'Safari’de herhangi bir web sayfasını açın ve adres çubuğunun yanındaki sayfa menüsüne (⋯) dokunun.'], ['“Uzantılar” veya “Uzantıları Yönet”i açın', 'Menüde bu uygulamayı bulun ve Content Blocker ile Safari Web Extension’ı etkinleştirin.'], ['Uygulamaya dönüp durumu kontrol edin', 'Reklam engelleyiciye dönün ve “Tekrar kontrol et” seçeneğine dokunun. Durum etkin olduğunda hazırdır.']] },
         vi: { title: 'Bật tiện ích Safari', subtitle: 'Thực hiện vài bước để bật chặn quảng cáo và bảo vệ Safari.', steps: [['Mở menu trang của Safari', 'Mở một trang web trong Safari và nhấn menu trang (⋯) cạnh thanh địa chỉ.'], ['Mở “Tiện ích” hoặc “Quản lý tiện ích”', 'Tìm ứng dụng này trong menu và bật Content Blocker cùng Safari Web Extension.'], ['Quay lại ứng dụng và kiểm tra trạng thái', 'Quay lại trình chặn quảng cáo và nhấn “Kiểm tra lại”. Khi trạng thái hoạt động, thiết lập đã hoàn tất.']] }
       };
+
+      const topicTranslations = {
+        ios17: {
+          ko: { title: 'iOS 17에서 확장 프로그램 켜기', subtitle: 'iOS 17용 Safari 확장 설정 경로입니다.', steps: [['Safari 설정 열기', '설정 → Safari → 확장 프로그램을 여세요.'], ['이 앱의 확장 프로그램 켜기', 'Content Blocker와 Safari Web Extension을 각각 켜세요.'], ['앱으로 돌아가 확인', '앱으로 돌아와 “다시 확인”을 탭한 뒤 Safari 페이지를 새로 고치세요.']] },
+          es: { title: 'Activar extensiones en iOS 17', subtitle: 'Ruta de configuración de extensiones de Safari para iOS 17.', steps: [['Abre los ajustes de Safari', 'Abre Ajustes → Safari → Extensiones.'], ['Activa las extensiones de esta app', 'Activa Content Blocker y Safari Web Extension por separado.'], ['Vuelve a la app y comprueba', 'Vuelve a la app, toca “Comprobar de nuevo” y recarga la página de Safari.']] },
+          fr: { title: 'Activer les extensions sur iOS 17', subtitle: 'Chemin de configuration des extensions Safari pour iOS 17.', steps: [['Ouvrir les réglages Safari', 'Ouvrez Réglages → Safari → Extensions.'], ['Activer les extensions de cette app', 'Activez séparément Content Blocker et Safari Web Extension.'], ['Revenir dans l’app et vérifier', 'Revenez dans l’app, touchez « Vérifier à nouveau », puis rechargez la page Safari.']] },
+          de: { title: 'Erweiterungen unter iOS 17 aktivieren', subtitle: 'Safari-Erweiterungseinrichtung für iOS 17.', steps: [['Safari-Einstellungen öffnen', 'Öffnen Sie Einstellungen → Safari → Erweiterungen.'], ['Erweiterungen dieser App aktivieren', 'Aktivieren Sie Content Blocker und Safari Web Extension separat.'], ['Zur App zurückkehren und prüfen', 'Kehren Sie zur App zurück, tippen Sie auf „Erneut prüfen“ und laden Sie die Safari-Seite neu.']] },
+          'pt-BR': { title: 'Ativar extensões no iOS 17', subtitle: 'Caminho de configuração das extensões do Safari no iOS 17.', steps: [['Abra os ajustes do Safari', 'Abra Ajustes → Safari → Extensões.'], ['Ative as extensões deste app', 'Ative Content Blocker e Safari Web Extension separadamente.'], ['Volte ao app e verifique', 'Volte ao app, toque em “Verificar novamente” e recarregue a página do Safari.']] },
+          it: { title: 'Attivare le estensioni su iOS 17', subtitle: 'Percorso di configurazione delle estensioni Safari per iOS 17.', steps: [['Apri le impostazioni di Safari', 'Apri Impostazioni → Safari → Estensioni.'], ['Attiva le estensioni di questa app', 'Attiva separatamente Content Blocker e Safari Web Extension.'], ['Torna all’app e controlla', 'Torna all’app, tocca “Controlla di nuovo” e ricarica la pagina Safari.']] },
+          ru: { title: 'Включение расширений в iOS 17', subtitle: 'Путь настройки расширений Safari для iOS 17.', steps: [['Откройте настройки Safari', 'Откройте Настройки → Safari → Расширения.'], ['Включите расширения приложения', 'Включите Content Blocker и Safari Web Extension отдельно.'], ['Вернитесь в приложение и проверьте', 'Вернитесь в приложение, нажмите «Проверить снова» и перезагрузите страницу Safari.']] },
+          ar: { title: 'تفعيل الإضافات على iOS 17', subtitle: 'مسار إعداد إضافات Safari على iOS 17.', steps: [['افتح إعدادات Safari', 'افتح الإعدادات ← Safari ← الإضافات.'], ['فعّل إضافات هذا التطبيق', 'فعّل Content Blocker وSafari Web Extension كلًا على حدة.'], ['عد إلى التطبيق وتحقق', 'عد إلى التطبيق واضغط «تحقق مرة أخرى»، ثم أعد تحميل صفحة Safari.']] },
+          hi: { title: 'iOS 17 पर एक्सटेंशन चालू करें', subtitle: 'iOS 17 के लिए Safari एक्सटेंशन सेटअप पथ।', steps: [['Safari सेटिंग्स खोलें', 'सेटिंग्स → Safari → एक्सटेंशन खोलें।'], ['इस ऐप के एक्सटेंशन चालू करें', 'Content Blocker और Safari Web Extension को अलग-अलग चालू करें।'], ['ऐप पर लौटकर जाँचें', 'ऐप पर लौटें, “फिर जाँचें” दबाएँ, फिर Safari पेज रीफ़्रेश करें।']] },
+          nl: { title: 'Extensies inschakelen op iOS 17', subtitle: 'Safari-extensie-instelling voor iOS 17.', steps: [['Open Safari-instellingen', 'Open Instellingen → Safari → Extensies.'], ['Schakel de extensies van deze app in', 'Schakel Content Blocker en Safari Web Extension afzonderlijk in.'], ['Ga terug en controleer', 'Ga terug naar de app, tik op “Opnieuw controleren” en laad de Safari-pagina opnieuw.']] },
+          tr: { title: 'iOS 17’de uzantıları etkinleştirin', subtitle: 'iOS 17 için Safari uzantısı kurulum yolu.', steps: [['Safari ayarlarını açın', 'Ayarlar → Safari → Uzantılar bölümünü açın.'], ['Bu uygulamanın uzantılarını açın', 'Content Blocker ve Safari Web Extension’ı ayrı ayrı etkinleştirin.'], ['Uygulamaya dönüp kontrol edin', 'Uygulamaya dönün, “Tekrar kontrol et”e dokunun ve Safari sayfasını yenileyin.']] },
+          vi: { title: 'Bật tiện ích trên iOS 17', subtitle: 'Đường dẫn thiết lập tiện ích Safari cho iOS 17.', steps: [['Mở cài đặt Safari', 'Mở Cài đặt → Safari → Tiện ích.'], ['Bật tiện ích của ứng dụng này', 'Bật riêng Content Blocker và Safari Web Extension.'], ['Quay lại ứng dụng và kiểm tra', 'Quay lại ứng dụng, nhấn “Kiểm tra lại”, rồi tải lại trang Safari.']] }
+        },
+        ios18: {
+          ko: { title: 'iOS 18 이상에서 확장 프로그램 켜기', subtitle: '최신 iOS 버전용 Safari 확장 설정 경로입니다.', steps: [['Safari 페이지 메뉴 열기', 'Safari에서 웹페이지를 열고 주소 표시줄 근처의 페이지 메뉴 버튼을 탭하세요.'], ['확장 프로그램 관리 열기', '확장 프로그램 → 확장 프로그램 관리를 선택한 뒤 이 앱의 확장 프로그램을 켜세요.'], ['웹사이트 접근 허용', '접근 권한을 묻는 경우 허용하고 앱으로 돌아가 상태를 확인하세요.']] },
+          es: { title: 'Activar extensiones en iOS 18+', subtitle: 'Configuración de extensiones de Safari para versiones recientes de iOS.', steps: [['Abre el menú de página de Safari', 'Abre una página en Safari y toca el botón de menú junto a la barra de direcciones.'], ['Abre Gestionar extensiones', 'Elige Extensiones → Gestionar extensiones y activa las extensiones de esta app.'], ['Permite el acceso a sitios web', 'Si se solicita acceso a sitios web, permítelo y vuelve a la app para comprobar el estado.']] },
+          fr: { title: 'Activer les extensions sur iOS 18+', subtitle: 'Configuration des extensions Safari pour les versions récentes d’iOS.', steps: [['Ouvrir le menu de page Safari', 'Ouvrez une page dans Safari et touchez le bouton de menu près de la barre d’adresse.'], ['Ouvrir Gérer les extensions', 'Choisissez Extensions → Gérer les extensions, puis activez les extensions de cette app.'], ['Autoriser l’accès aux sites web', 'Si l’accès aux sites web est demandé, autorisez-le puis revenez dans l’app pour vérifier.']] },
+          de: { title: 'Erweiterungen unter iOS 18+ aktivieren', subtitle: 'Safari-Erweiterungseinrichtung für neuere iOS-Versionen.', steps: [['Safari-Seitenmenü öffnen', 'Öffnen Sie eine Webseite in Safari und tippen Sie auf die Menütaste nahe der Adressleiste.'], ['Erweiterungen verwalten öffnen', 'Wählen Sie Erweiterungen → Erweiterungen verwalten und aktivieren Sie die Erweiterungen dieser App.'], ['Website-Zugriff erlauben', 'Wenn Website-Zugriff abgefragt wird, erlauben Sie ihn und prüfen Sie danach den Status in der App.']] },
+          'pt-BR': { title: 'Ativar extensões no iOS 18+', subtitle: 'Configuração de extensões do Safari para versões recentes do iOS.', steps: [['Abra o menu da página do Safari', 'Abra uma página no Safari e toque no botão de menu perto da barra de endereço.'], ['Abra Gerenciar extensões', 'Escolha Extensões → Gerenciar extensões e ative as extensões deste app.'], ['Permita acesso aos sites', 'Se o sistema pedir acesso a sites, permita e volte ao app para verificar o status.']] },
+          it: { title: 'Attivare le estensioni su iOS 18+', subtitle: 'Configurazione delle estensioni Safari per le versioni iOS recenti.', steps: [['Apri il menu pagina di Safari', 'Apri una pagina in Safari e tocca il pulsante del menu vicino alla barra degli indirizzi.'], ['Apri Gestisci estensioni', 'Scegli Estensioni → Gestisci estensioni e attiva le estensioni di questa app.'], ['Consenti l’accesso ai siti web', 'Se richiesto, consenti l’accesso ai siti web e torna nell’app per controllare lo stato.']] },
+          ru: { title: 'Включение расширений в iOS 18+', subtitle: 'Настройка расширений Safari для новых версий iOS.', steps: [['Откройте меню страницы Safari', 'Откройте страницу в Safari и нажмите кнопку меню рядом с адресной строкой.'], ['Откройте управление расширениями', 'Выберите Расширения → Управление расширениями и включите расширения этого приложения.'], ['Разрешите доступ к сайтам', 'Если система запросит доступ к сайтам, разрешите его и вернитесь в приложение для проверки.']] },
+          ar: { title: 'تفعيل الإضافات على iOS 18+', subtitle: 'إعداد إضافات Safari للإصدارات الحديثة من iOS.', steps: [['افتح قائمة صفحة Safari', 'افتح صفحة في Safari واضغط زر القائمة قرب شريط العنوان.'], ['افتح إدارة الإضافات', 'اختر الإضافات ← إدارة الإضافات، ثم فعّل إضافات هذا التطبيق.'], ['اسمح بالوصول إلى المواقع', 'إذا طُلب إذن الوصول إلى المواقع، اسمح به ثم عد إلى التطبيق للتحقق من الحالة.']] },
+          hi: { title: 'iOS 18+ पर एक्सटेंशन चालू करें', subtitle: 'नए iOS संस्करणों के लिए Safari एक्सटेंशन सेटअप।', steps: [['Safari पेज मेनू खोलें', 'Safari में पेज खोलें और एड्रेस बार के पास मेनू बटन दबाएँ।'], ['एक्सटेंशन प्रबंधन खोलें', 'एक्सटेंशन → एक्सटेंशन प्रबंधित करें चुनें और इस ऐप के एक्सटेंशन चालू करें।'], ['वेबसाइट एक्सेस की अनुमति दें', 'यदि वेबसाइट एक्सेस माँगा जाए, अनुमति दें और स्थिति जाँचने के लिए ऐप पर लौटें।']] },
+          nl: { title: 'Extensies inschakelen op iOS 18+', subtitle: 'Safari-extensie-instelling voor recente iOS-versies.', steps: [['Open het paginamenu van Safari', 'Open een pagina in Safari en tik op de menuknop bij de adresbalk.'], ['Open Beheer extensies', 'Kies Extensies → Beheer extensies en schakel de extensies van deze app in.'], ['Sta websitetoegang toe', 'Als toegang tot websites wordt gevraagd, sta dit toe en ga terug naar de app om te controleren.']] },
+          tr: { title: 'iOS 18+’ta uzantıları etkinleştirin', subtitle: 'Yeni iOS sürümleri için Safari uzantısı kurulumu.', steps: [['Safari sayfa menüsünü açın', 'Safari’de bir sayfa açın ve adres çubuğunun yanındaki menü düğmesine dokunun.'], ['Uzantıları Yönet’i açın', 'Uzantılar → Uzantıları Yönet’i seçin ve bu uygulamanın uzantılarını etkinleştirin.'], ['Web sitesi erişimine izin verin', 'Web sitesi erişimi istenirse izin verin ve durumu kontrol etmek için uygulamaya dönün.']] },
+          vi: { title: 'Bật tiện ích trên iOS 18+', subtitle: 'Thiết lập tiện ích Safari cho các phiên bản iOS mới.', steps: [['Mở menu trang Safari', 'Mở một trang trong Safari và nhấn nút menu gần thanh địa chỉ.'], ['Mở Quản lý tiện ích', 'Chọn Tiện ích → Quản lý tiện ích, rồi bật tiện ích của ứng dụng này.'], ['Cho phép truy cập trang web', 'Nếu hệ thống hỏi quyền truy cập trang web, hãy cho phép rồi quay lại ứng dụng để kiểm tra.']] }
+        },
+        'content-blocker': {
+          ko: { title: '기본 광고 차단 켜기', subtitle: 'Content Blocker는 기본 광고, 추적기, 필터 규칙을 처리합니다.', steps: [['시스템 설정 열기', '설정 → Safari → 확장 프로그램으로 이동하세요.'], ['Content Blocker 켜기', '광고 차단기를 찾아 Content Blocker를 켜세요.'], ['앱으로 돌아가 규칙 적용', '앱으로 돌아와 보호를 켜고 규칙 적용이 완료될 때까지 기다리세요.']] },
+          es: { title: 'Activar bloqueo básico de anuncios', subtitle: 'Content Blocker gestiona anuncios básicos, rastreadores y reglas de filtro.', steps: [['Abre Ajustes', 'Abre Ajustes → Safari → Extensiones.'], ['Activa Content Blocker', 'Busca Ad Blocker y activa Content Blocker.'], ['Vuelve a la app y aplica reglas', 'Vuelve a la app, activa la protección y espera a que se apliquen las reglas.']] },
+          fr: { title: 'Activer le blocage de base', subtitle: 'Content Blocker gère les publicités de base, les traceurs et les règles de filtrage.', steps: [['Ouvrir Réglages', 'Ouvrez Réglages → Safari → Extensions.'], ['Activer Content Blocker', 'Trouvez Ad Blocker et activez Content Blocker.'], ['Revenir dans l’app et appliquer les règles', 'Revenez dans l’app, activez la protection et attendez l’application des règles.']] },
+          de: { title: 'Basis-Werbeblockierung aktivieren', subtitle: 'Content Blocker verarbeitet grundlegende Anzeigen, Tracker und Filterregeln.', steps: [['Einstellungen öffnen', 'Öffnen Sie Einstellungen → Safari → Erweiterungen.'], ['Content Blocker aktivieren', 'Suchen Sie Ad Blocker und aktivieren Sie Content Blocker.'], ['Zur App zurückkehren und Regeln anwenden', 'Kehren Sie zur App zurück, aktivieren Sie den Schutz und warten Sie, bis die Regeln angewendet sind.']] },
+          'pt-BR': { title: 'Ativar bloqueio básico de anúncios', subtitle: 'Content Blocker cuida de anúncios básicos, rastreadores e regras de filtro.', steps: [['Abra os Ajustes', 'Abra Ajustes → Safari → Extensões.'], ['Ative Content Blocker', 'Encontre Ad Blocker e ative Content Blocker.'], ['Volte ao app e aplique as regras', 'Volte ao app, ative a proteção e aguarde a aplicação das regras.']] },
+          it: { title: 'Attiva il blocco annunci di base', subtitle: 'Content Blocker gestisce annunci di base, tracker e regole di filtro.', steps: [['Apri Impostazioni', 'Apri Impostazioni → Safari → Estensioni.'], ['Attiva Content Blocker', 'Trova Ad Blocker e attiva Content Blocker.'], ['Torna all’app e applica le regole', 'Torna all’app, attiva la protezione e attendi che le regole vengano applicate.']] },
+          ru: { title: 'Включение базовой блокировки рекламы', subtitle: 'Content Blocker обрабатывает базовую рекламу, трекеры и правила фильтрации.', steps: [['Откройте настройки', 'Откройте Настройки → Safari → Расширения.'], ['Включите Content Blocker', 'Найдите Ad Blocker и включите Content Blocker.'], ['Вернитесь в приложение и примените правила', 'Вернитесь в приложение, включите защиту и дождитесь применения правил.']] },
+          ar: { title: 'تفعيل الحظر الأساسي للإعلانات', subtitle: 'يتولى Content Blocker الإعلانات الأساسية والمتتبعات وقواعد التصفية.', steps: [['افتح الإعدادات', 'افتح الإعدادات ← Safari ← الإضافات.'], ['فعّل Content Blocker', 'ابحث عن Ad Blocker وفعّل Content Blocker.'], ['عد إلى التطبيق وطبّق القواعد', 'عد إلى التطبيق وفعّل الحماية وانتظر اكتمال تطبيق القواعد.']] },
+          hi: { title: 'बेसिक विज्ञापन ब्लॉकिंग चालू करें', subtitle: 'Content Blocker बुनियादी विज्ञापन, ट्रैकर और फ़िल्टर नियम संभालता है।', steps: [['सेटिंग्स खोलें', 'सेटिंग्स → Safari → एक्सटेंशन खोलें।'], ['Content Blocker चालू करें', 'Ad Blocker खोजें और Content Blocker चालू करें।'], ['ऐप पर लौटकर नियम लागू करें', 'ऐप पर लौटें, सुरक्षा चालू करें और नियम लागू होने तक प्रतीक्षा करें।']] },
+          nl: { title: 'Basisadvertentieblokkering inschakelen', subtitle: 'Content Blocker verwerkt basisadvertenties, trackers en filterregels.', steps: [['Open Instellingen', 'Open Instellingen → Safari → Extensies.'], ['Schakel Content Blocker in', 'Zoek Ad Blocker en schakel Content Blocker in.'], ['Ga terug en pas regels toe', 'Ga terug naar de app, schakel bescherming in en wacht tot de regels zijn toegepast.']] },
+          tr: { title: 'Temel reklam engellemeyi etkinleştirin', subtitle: 'Content Blocker temel reklamları, izleyicileri ve filtre kurallarını işler.', steps: [['Ayarları açın', 'Ayarlar → Safari → Uzantılar bölümünü açın.'], ['Content Blocker’ı etkinleştirin', 'Ad Blocker’ı bulun ve Content Blocker’ı etkinleştirin.'], ['Uygulamaya dönüp kuralları uygulayın', 'Uygulamaya dönün, korumayı etkinleştirin ve kuralların uygulanmasını bekleyin.']] },
+          vi: { title: 'Bật chặn quảng cáo cơ bản', subtitle: 'Content Blocker xử lý quảng cáo cơ bản, trình theo dõi và quy tắc lọc.', steps: [['Mở Cài đặt', 'Mở Cài đặt → Safari → Tiện ích.'], ['Bật Content Blocker', 'Tìm Ad Blocker và bật Content Blocker.'], ['Quay lại ứng dụng và áp dụng quy tắc', 'Quay lại ứng dụng, bật bảo vệ và chờ quy tắc được áp dụng.']] }
+        },
+        'web-extension': {
+          ko: { title: 'Safari 웹 확장 켜기', subtitle: 'Safari Web Extension은 요소 선택과 동적 페이지 향상을 담당합니다.', steps: [['Safari 확장 설정 열기', '설정 → Safari → 확장 프로그램에서 이 앱을 찾으세요.'], ['웹사이트 접근 허용', 'Safari Web Extension을 켜고 권한 안내가 나오면 웹사이트 접근을 허용하세요.'], ['웹페이지 새로 고침', 'Safari로 돌아가 페이지를 새로 고치면 요소 선택과 동적 차단을 사용할 수 있습니다.']] },
+          es: { title: 'Activar mejora web de Safari', subtitle: 'Safari Web Extension permite la selección de elementos y mejoras en páginas dinámicas.', steps: [['Abre los ajustes de extensiones de Safari', 'Abre Ajustes → Safari → Extensiones y busca esta app.'], ['Permite acceso a sitios web', 'Activa Safari Web Extension y permite el acceso a sitios cuando se solicite.'], ['Recarga la página', 'Vuelve a Safari y recarga la página para usar la selección de elementos y el bloqueo dinámico.']] },
+          fr: { title: 'Activer l’amélioration web Safari', subtitle: 'Safari Web Extension gère la sélection d’éléments et les améliorations des pages dynamiques.', steps: [['Ouvrir les réglages d’extensions Safari', 'Ouvrez Réglages → Safari → Extensions et trouvez cette app.'], ['Autoriser l’accès aux sites web', 'Activez Safari Web Extension et autorisez l’accès aux sites lorsque demandé.'], ['Recharger la page', 'Revenez dans Safari et rechargez la page pour utiliser la sélection d’éléments et le blocage dynamique.']] },
+          de: { title: 'Safari-Web-Erweiterung aktivieren', subtitle: 'Safari Web Extension ermöglicht Elementauswahl und Verbesserungen für dynamische Seiten.', steps: [['Safari-Erweiterungseinstellungen öffnen', 'Öffnen Sie Einstellungen → Safari → Erweiterungen und suchen Sie diese App.'], ['Website-Zugriff erlauben', 'Aktivieren Sie Safari Web Extension und erlauben Sie Website-Zugriff, wenn Sie dazu aufgefordert werden.'], ['Webseite neu laden', 'Kehren Sie zu Safari zurück und laden Sie die Seite neu, um Elementauswahl und dynamisches Blockieren zu nutzen.']] },
+          'pt-BR': { title: 'Ativar aprimoramento web do Safari', subtitle: 'Safari Web Extension permite seleção de elementos e melhorias em páginas dinâmicas.', steps: [['Abra os ajustes de extensões do Safari', 'Abra Ajustes → Safari → Extensões e encontre este app.'], ['Permita acesso aos sites', 'Ative Safari Web Extension e permita acesso aos sites quando solicitado.'], ['Recarregue a página', 'Volte ao Safari e recarregue a página para usar seleção de elementos e bloqueio dinâmico.']] },
+          it: { title: 'Attiva il miglioramento web di Safari', subtitle: 'Safari Web Extension abilita la selezione degli elementi e miglioramenti per pagine dinamiche.', steps: [['Apri le impostazioni delle estensioni Safari', 'Apri Impostazioni → Safari → Estensioni e trova questa app.'], ['Consenti l’accesso ai siti web', 'Attiva Safari Web Extension e consenti l’accesso ai siti quando richiesto.'], ['Ricarica la pagina', 'Torna in Safari e ricarica la pagina per usare la selezione degli elementi e il blocco dinamico.']] },
+          ru: { title: 'Включение веб-расширения Safari', subtitle: 'Safari Web Extension отвечает за выбор элементов и улучшения динамических страниц.', steps: [['Откройте настройки расширений Safari', 'Откройте Настройки → Safari → Расширения и найдите это приложение.'], ['Разрешите доступ к сайтам', 'Включите Safari Web Extension и разрешите доступ к сайтам, если появится запрос.'], ['Перезагрузите страницу', 'Вернитесь в Safari и перезагрузите страницу, чтобы использовать выбор элементов и динамическую блокировку.']] },
+          ar: { title: 'تفعيل تحسين الويب في Safari', subtitle: 'تدعم Safari Web Extension اختيار عناصر الصفحة وتحسين الصفحات الديناميكية.', steps: [['افتح إعدادات إضافات Safari', 'افتح الإعدادات ← Safari ← الإضافات وابحث عن هذا التطبيق.'], ['اسمح بالوصول إلى المواقع', 'فعّل Safari Web Extension واسمح بالوصول إلى المواقع عند ظهور الطلب.'], ['أعد تحميل الصفحة', 'عد إلى Safari وأعد تحميل الصفحة لاستخدام اختيار العناصر والحظر الديناميكي.']] },
+          hi: { title: 'Safari वेब एन्हांसमेंट चालू करें', subtitle: 'Safari Web Extension तत्व चयन और डायनेमिक पेज सुधार चलाता है।', steps: [['Safari एक्सटेंशन सेटिंग्स खोलें', 'सेटिंग्स → Safari → एक्सटेंशन खोलें और इस ऐप को खोजें।'], ['वेबसाइट एक्सेस की अनुमति दें', 'Safari Web Extension चालू करें और संकेत मिलने पर वेबसाइट एक्सेस की अनुमति दें।'], ['वेबपेज रीफ़्रेश करें', 'Safari पर लौटें और पेज रीफ़्रेश करें, फिर तत्व चयन और डायनेमिक ब्लॉकिंग इस्तेमाल करें।']] },
+          nl: { title: 'Safari-webverbetering inschakelen', subtitle: 'Safari Web Extension verzorgt elementselectie en verbeteringen voor dynamische pagina’s.', steps: [['Open Safari-extensie-instellingen', 'Open Instellingen → Safari → Extensies en zoek deze app.'], ['Sta websitetoegang toe', 'Schakel Safari Web Extension in en sta websitetoegang toe wanneer daarom wordt gevraagd.'], ['Laad de pagina opnieuw', 'Ga terug naar Safari en laad de pagina opnieuw om elementselectie en dynamische blokkering te gebruiken.']] },
+          tr: { title: 'Safari web geliştirmesini etkinleştirin', subtitle: 'Safari Web Extension öğe seçimi ve dinamik sayfa geliştirmelerini sağlar.', steps: [['Safari uzantı ayarlarını açın', 'Ayarlar → Safari → Uzantılar bölümünü açın ve bu uygulamayı bulun.'], ['Web sitesi erişimine izin verin', 'Safari Web Extension’ı etkinleştirin ve istendiğinde web sitesi erişimine izin verin.'], ['Web sayfasını yenileyin', 'Safari’ye dönüp sayfayı yenileyerek öğe seçimini ve dinamik engellemeyi kullanın.']] },
+          vi: { title: 'Bật cải thiện web Safari', subtitle: 'Safari Web Extension hỗ trợ chọn phần tử và cải thiện trang động.', steps: [['Mở cài đặt tiện ích Safari', 'Mở Cài đặt → Safari → Tiện ích và tìm ứng dụng này.'], ['Cho phép truy cập trang web', 'Bật Safari Web Extension và cho phép truy cập trang web khi được hỏi.'], ['Tải lại trang web', 'Quay lại Safari và tải lại trang để dùng chọn phần tử và chặn động.']] }
+        }
+      };
+      const translatedTopic = topicTranslations[pageKey]?.[language];
       const general = pageKey === 'ios' ? generalTranslations[language] : null;
-      if (general) {
-        content.title[language] = general.title;
-        content.subtitle[language] = general.subtitle;
+      const localizedContent = general || translatedTopic;
+      if (localizedContent) {
+        content.title[language] = localizedContent.title;
+        content.subtitle[language] = localizedContent.subtitle;
       }
 
       const faqCopy = {
@@ -613,6 +700,12 @@
 
       const text = (item) => item[language] || item.en || item.zh;
       const stepText = (zh, en, ja) => ({ zh, en, ja })[language] || en || zh;
+      const pageMenuGlyphHtml = '<span class="page-menu-glyph" role="img" aria-label="Safari page menu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="glyph-extension" d="M5.5 4h7.9c.7 0 1.2.5 1.2 1.2V8h1.2a2.2 2.2 0 1 1 0 4.4h-1.2v1.4c0 .7-.5 1.2-1.2 1.2H9.8v-1.1a2 2 0 1 0-4 0V15h-.3c-.7 0-1.2-.5-1.2-1.2V5.2c0-.7.5-1.2 1.2-1.2Z"></path><rect class="glyph-line" x="5" y="17" width="14" height="2" rx="1"></rect><rect class="glyph-line" x="5" y="20.5" width="14" height="2" rx="1"></rect></svg></span>';
+      const withPageMenuGlyph = (value) => value
+        .replaceAll('（⋯）', pageMenuGlyphHtml)
+        .replaceAll('(⋯)', pageMenuGlyphHtml)
+        .replaceAll('（…）', pageMenuGlyphHtml)
+        .replaceAll('(...)', pageMenuGlyphHtml);
       document.documentElement.lang = language === 'zh' ? 'zh-CN' : language;
       document.documentElement.dir = language === 'ar' ? 'rtl' : 'ltr';
       document.title = text(content.title) + ' · Ad Blocker';
@@ -651,12 +744,15 @@
       content.steps.forEach((step, index) => {
         const article = document.createElement('article');
         article.className = 'step';
-        const translatedStep = general?.steps[index];
-        article.innerHTML = `<div class="number">${index + 1}</div><div><h2>${translatedStep?.[0] || stepText(step[0], step[1], step[2])}</h2><p>${translatedStep?.[1] || stepText(step[3], step[4], step[4])}</p></div>`;
+        const translatedStep = localizedContent?.steps[index];
+        const title = translatedStep?.[0] || stepText(step[0], step[1], step[2]);
+        const body = withPageMenuGlyph(translatedStep?.[1] || stepText(step[3], step[4], step[4]));
+        article.innerHTML = `<div class="number">${index + 1}</div><div><h2>${title}</h2><p>${body}</p></div>`;
         if (pageKey === 'ios') {
           const visual = document.createElement('img');
           visual.className = 'step-visual';
-          visual.loading = 'lazy';
+          visual.loading = index === 0 ? 'eager' : 'lazy';
+          if (index === 0) visual.fetchPriority = 'high';
           const baseName = `step-${index + 1}-${['page-menu', 'extensions', 'protected'][index]}`;
           visual.dataset.darkSrc = `guide_assets/${baseName}.png`;
           visual.dataset.lightSrc = `guide_assets/${baseName}-light.png`;

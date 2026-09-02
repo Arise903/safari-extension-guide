@@ -241,6 +241,256 @@
       display: block; width: min(100%, 250px); margin: 16px auto 0;
       border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--step-visual-shadow);
     }
+    .device-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px;
+      border: 1px solid var(--theme-chip-border);
+      border-radius: 999px;
+      background: var(--card);
+    }
+    .device-toggle button {
+      border: 1px solid transparent;
+      border-radius: 999px;
+      background: transparent;
+      color: var(--theme-chip-text);
+      font: inherit;
+      font-size: 12px;
+      line-height: 1;
+      padding: 8px 11px;
+      cursor: pointer;
+    }
+    .device-toggle button.active {
+      background: var(--theme-chip-active-bg);
+      border-color: var(--theme-chip-active-border);
+      color: var(--theme-chip-active-text);
+      font-weight: 650;
+    }
+    .ipad-safari-visual {
+      width: min(100%, 520px);
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 50% 28%, rgba(255, 74, 70, .08), transparent 36%),
+        linear-gradient(180deg, color-mix(in srgb, var(--card) 92%, white 8%), var(--card));
+    }
+    .ipad-safari-frame {
+      padding: 18px 18px 22px;
+      background: color-mix(in srgb, var(--card) 86%, var(--bg) 14%);
+    }
+    .ipad-safari-status {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: var(--text);
+      font-size: 11px;
+      font-weight: 650;
+      margin-bottom: 9px;
+    }
+    .ipad-safari-toolbar {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      align-items: center;
+      gap: 12px;
+      min-height: 50px;
+      padding: 8px 10px;
+      border-radius: 24px;
+      background: color-mix(in srgb, var(--card) 88%, transparent);
+      box-shadow: 0 8px 24px rgba(35, 24, 21, .10);
+    }
+    :root[data-theme="dark"] .ipad-safari-toolbar {
+      box-shadow: 0 10px 26px rgba(0, 0, 0, .26);
+    }
+    .ipad-toolbar-side {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .ipad-toolbar-btn, .ipad-address-icon, .ipad-highlight-target {
+      display: inline-grid;
+      place-items: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 12px;
+      background: color-mix(in srgb, var(--bg) 70%, var(--card) 30%);
+      color: var(--text);
+      font-size: 17px;
+      line-height: 1;
+    }
+    .ipad-address-bar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-width: 0;
+      height: 42px;
+      padding: 0 12px;
+      border-radius: 21px;
+      background: color-mix(in srgb, var(--bg) 62%, var(--card) 38%);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 650;
+      letter-spacing: -.1px;
+    }
+    .ipad-domain {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .ipad-toolbar-glyph {
+      width: 18px;
+      height: 18px;
+      color: currentColor;
+    }
+    .ipad-toolbar-glyph path, .ipad-toolbar-glyph rect {
+      stroke: currentColor;
+      stroke-width: 1.8;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .ipad-highlight-wrap {
+      position: relative;
+      display: inline-grid;
+      place-items: center;
+    }
+    .ipad-highlight-target {
+      background: transparent;
+      border-radius: 9px;
+      color: var(--text);
+    }
+    .ipad-highlight-ring {
+      position: absolute;
+      inset: -5px;
+      border: 4px solid #ff2f2f;
+      border-radius: 2px;
+      pointer-events: none;
+      box-shadow: 0 0 0 1px rgba(255, 255, 255, .55);
+    }
+    .ipad-visual-caption {
+      margin-top: 13px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.45;
+    }
+    .ipad-safari-page {
+      margin-top: 14px;
+      min-height: 160px;
+      border-radius: 22px;
+      border: 1px solid var(--line);
+      background:
+        linear-gradient(180deg, rgba(255,255,255,.34), transparent),
+        color-mix(in srgb, var(--bg) 70%, var(--card) 30%);
+      padding: 18px;
+    }
+    .ipad-web-card {
+      width: min(100%, 330px);
+      margin: 0 auto;
+      border-radius: 18px;
+      background: var(--card);
+      box-shadow: 0 12px 28px rgba(35, 24, 21, .08);
+      overflow: hidden;
+    }
+    .ipad-web-hero {
+      height: 58px;
+      background: linear-gradient(135deg, #ffe0df, #fff5f4 42%, #f1f3f7);
+    }
+    .ipad-web-lines {
+      display: grid;
+      gap: 8px;
+      padding: 14px;
+    }
+    .ipad-web-line {
+      height: 8px;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--muted) 18%, transparent);
+    }
+    .ipad-web-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      padding: 0 14px 14px;
+    }
+    .ipad-web-thumb {
+      height: 42px;
+      border-radius: 10px;
+      background: color-mix(in srgb, var(--muted) 12%, transparent);
+    }
+    .ipad-extension-popover {
+      width: min(100%, 340px);
+      margin: 14px auto 0;
+      padding: 12px;
+      border-radius: 22px;
+      background: color-mix(in srgb, var(--card) 94%, transparent);
+      border: 1px solid var(--line);
+      box-shadow: 0 16px 34px rgba(35, 24, 21, .12);
+    }
+    .ipad-popover-title {
+      margin: 2px 2px 10px;
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 750;
+    }
+    .ipad-extension-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 8px;
+      border-radius: 14px;
+      background: color-mix(in srgb, var(--bg) 58%, var(--card) 42%);
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 650;
+    }
+    .ipad-extension-row + .ipad-extension-row { margin-top: 8px; }
+    .ipad-switch {
+      width: 42px;
+      height: 24px;
+      border-radius: 999px;
+      background: #22c55e;
+      position: relative;
+      flex: 0 0 auto;
+    }
+    .ipad-switch::after {
+      content: "";
+      position: absolute;
+      top: 3px;
+      right: 3px;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: #fff;
+      box-shadow: 0 1px 4px rgba(0,0,0,.18);
+    }
+    .ipad-protected-panel {
+      width: min(100%, 360px);
+      margin: 18px auto 0;
+      padding: 16px;
+      border-radius: 24px;
+      background: linear-gradient(135deg, rgba(8, 211, 161, .12), rgba(255, 74, 70, .05));
+      border: 1px solid rgba(8, 211, 161, .35);
+    }
+    .ipad-protected-badge {
+      width: 58px;
+      height: 58px;
+      margin: 0 auto 12px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #08d3a1;
+      color: #fff;
+      font-size: 31px;
+      font-weight: 800;
+      box-shadow: 0 0 0 8px rgba(8, 211, 161, .16);
+    }
+    .ipad-protected-title {
+      text-align: center;
+      color: var(--text);
+      font-size: 16px;
+      font-weight: 750;
+    }
     .path {
       display: inline-flex; margin-top: 10px; padding: 7px 10px; border-radius: 9px;
       background: var(--path-bg); color: var(--path-text); font-size: 13px; border: 1px solid var(--path-border);
@@ -269,12 +519,21 @@
       .number { width: 36px; height: 36px; border-radius: 12px; font-size: 16px; }
       h1 { font-size: 25px; }
       .lang-select { padding-left: 9px; padding-right: 9px; }
+      .topbar { flex-wrap: wrap; }
+      .device-toggle { order: 3; width: 100%; justify-content: center; }
+      .ipad-safari-frame { padding: 14px 10px 18px; }
+      .ipad-safari-toolbar { grid-template-columns: 1fr; gap: 8px; border-radius: 20px; }
+      .ipad-toolbar-side { justify-content: center; }
     }
   </style>
 </head>
 <body>
   <main>
     <div class="topbar">
+      <div class="device-toggle" role="group" aria-label="Device">
+        <button type="button" id="device-iphone" data-device-option="iphone">iPhone</button>
+        <button type="button" id="device-ipad" data-device-option="ipad">iPad</button>
+      </div>
       <div class="theme-toggle" role="group" aria-label="Theme">
         <button type="button" id="theme-light" data-theme-option="light">Light</button>
         <button type="button" id="theme-dark" data-theme-option="dark">Dark</button>
@@ -342,6 +601,7 @@
       const params = new URLSearchParams(location.search);
       const guideUpdatedAt = '2026-08';
       const themeParam = params.get('theme');
+      const deviceParam = params.get('device') || params.get('platform');
       const requestedLanguage = params.get('lang') || params.get('language');
       const supportedLanguages = ['zh', 'en', 'ja', 'ko', 'es', 'fr', 'de', 'pt-BR', 'it', 'ru', 'ar', 'hi', 'nl', 'tr', 'vi'];
       // 上架引导页默认使用英文，避免系统语言与 App 语言不一致时出现意外切换。
@@ -355,12 +615,18 @@
       const storedTheme = (() => {
         try { return localStorage.getItem('guide-theme'); } catch (_) { return null; }
       })();
+      const storedDevice = (() => {
+        try { return localStorage.getItem('guide-device'); } catch (_) { return null; }
+      })();
       const preferredTheme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
         ? 'dark'
         : 'light';
       const theme = ['light', 'dark'].includes(themeParam)
         ? themeParam
         : (['light', 'dark'].includes(storedTheme) ? storedTheme : preferredTheme);
+      const device = ['iphone', 'ipad'].includes(deviceParam)
+        ? deviceParam
+        : (['iphone', 'ipad'].includes(storedDevice) ? storedDevice : 'iphone');
       const themeMeta = document.querySelector('meta[name="theme-color"]');
       const root = document.documentElement;
       const applyTheme = (nextTheme) => {
@@ -379,6 +645,7 @@
         });
       };
       root.dataset.theme = theme;
+      root.dataset.device = device;
 
       const copy = {
         zh: {
@@ -675,6 +942,8 @@
         tr: 'Bu kılavuzdaki görseller iOS 26 temel alınarak hazırlanmıştır. Diğer sürümler farklı görünebilir; cihazınızdaki menüleri izleyin.',
         vi: 'Hình minh họa trong hướng dẫn dùng iOS 26 làm chuẩn. Các phiên bản khác có thể khác nhau; hãy làm theo menu hiển thị trên thiết bị.'
       }[language] || 'Guide visuals use iOS 26. Other versions may look different; follow the menus shown on your device.';
+      const platformVersionName = device === 'ipad' ? 'iPadOS 26.6.1' : 'iOS 26';
+      const versionNoteForDevice = versionNoteCopy.replaceAll('iOS 26', platformVersionName);
 
       const doneCopy = {
         en: 'Tip: Content Blocker handles basic filtering, while Safari Web Extension handles element selection and dynamic pages. They can be enabled separately.',
@@ -699,6 +968,10 @@
       }[language] || 'steps · Updated';
 
       const text = (item) => item[language] || item.en || item.zh;
+      const deviceText = (value) => {
+        if (device !== 'ipad' || typeof value !== 'string') return value;
+        return value.replaceAll('iOS', 'iPadOS');
+      };
       const stepText = (zh, en, ja) => ({ zh, en, ja })[language] || en || zh;
       const pageMenuGlyphHtml = '<span class="page-menu-glyph" role="img" aria-label="Safari page menu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="glyph-extension" d="M5.5 4h7.9c.7 0 1.2.5 1.2 1.2V8h1.2a2.2 2.2 0 1 1 0 4.4h-1.2v1.4c0 .7-.5 1.2-1.2 1.2H9.8v-1.1a2 2 0 1 0-4 0V15h-.3c-.7 0-1.2-.5-1.2-1.2V5.2c0-.7.5-1.2 1.2-1.2Z"></path><rect class="glyph-line" x="5" y="17" width="14" height="2" rx="1"></rect><rect class="glyph-line" x="5" y="20.5" width="14" height="2" rx="1"></rect></svg></span>';
       const withPageMenuGlyph = (value) => value
@@ -706,37 +979,156 @@
         .replaceAll('(⋯)', pageMenuGlyphHtml)
         .replaceAll('（…）', pageMenuGlyphHtml)
         .replaceAll('(...)', pageMenuGlyphHtml);
+      const deviceCaptionCopy = {
+        zh: 'iPad 上的插件管理入口位于地址栏右侧，红框处为 Safari 扩展管理按钮。',
+        en: 'On iPad, the extension management entry sits on the right side of the address bar. The red box marks the Safari extension button.',
+        ja: 'iPadでは、拡張機能の管理入口はアドレスバー右側にあります。赤枠がSafari拡張ボタンです。',
+        ko: 'iPad에서는 확장 프로그램 관리 진입점이 주소 표시줄 오른쪽에 있습니다. 빨간 박스가 Safari 확장 버튼입니다.',
+        es: 'En iPad, la entrada para gestionar extensiones está a la derecha de la barra de direcciones. El recuadro rojo marca el botón de extensión de Safari.',
+        fr: 'Sur iPad, l’accès à la gestion des extensions se trouve à droite de la barre d’adresse. Le cadre rouge indique le bouton d’extension Safari.',
+        de: 'Auf dem iPad befindet sich der Einstieg zur Erweiterungsverwaltung rechts in der Adressleiste. Der rote Rahmen markiert die Safari-Erweiterung.',
+        'pt-BR': 'No iPad, a entrada de gerenciamento de extensões fica à direita da barra de endereço. O quadro vermelho marca o botão de extensão do Safari.',
+        it: 'Su iPad, l’accesso alla gestione delle estensioni è a destra della barra degli indirizzi. Il riquadro rosso indica il pulsante delle estensioni Safari.',
+        ru: 'На iPad вход в управление расширениями находится справа от адресной строки. Красная рамка отмечает кнопку расширений Safari.',
+        ar: 'على iPad، يوجد مدخل إدارة الإضافات يمين شريط العنوان. يوضح الإطار الأحمر زر إضافات Safari.',
+        hi: 'iPad पर एक्सटेंशन प्रबंधन प्रवेश एड्रेस बार के दाईं ओर होता है। लाल बॉक्स Safari एक्सटेंशन बटन दिखाता है।',
+        nl: 'Op iPad staat de ingang voor extensiebeheer rechts van de adresbalk. Het rode kader markeert de Safari-extensieknop.',
+        tr: 'iPad’de uzantı yönetimi girişi adres çubuğunun sağındadır. Kırmızı çerçeve Safari uzantı düğmesini gösterir.',
+        vi: 'Trên iPad, lối vào quản lý tiện ích nằm bên phải thanh địa chỉ. Khung đỏ đánh dấu nút tiện ích Safari.'
+      }[language] || 'On iPad, the extension management entry sits on the right side of the address bar. The red box marks the Safari extension button.';
+      const ipadStepVisualCopy = {
+        zh: [
+          'iPad Safari 地址栏右侧的红框是插件管理入口。',
+          '在 iPad 的扩展管理弹层中开启 Content Blocker 与 Safari Web Extension。',
+          '两个扩展开启后，返回 App 重新检测，状态变为已保护。'
+        ],
+        en: [
+          'The red box marks the extension management entry on the right side of the iPad Safari address bar.',
+          'Enable Content Blocker and Safari Web Extension in the iPad extension management popover.',
+          'After both extensions are enabled, return to the app and check again. Protection is ready.'
+        ],
+        ja: [
+          '赤枠はiPad Safariのアドレスバー右側にある拡張機能管理入口です。',
+          'iPadの拡張機能管理ポップオーバーでContent BlockerとSafari Web Extensionを有効にします。',
+          '両方の拡張機能を有効にしたらAppに戻って再確認します。保護の準備が完了します。'
+        ]
+      }[language] || [
+        deviceCaptionCopy,
+        'Enable Content Blocker and Safari Web Extension in the iPad extension management popover.',
+        'After both extensions are enabled, return to the app and check again. Protection is ready.'
+      ];
+      const applyDevice = (nextDevice) => {
+        root.dataset.device = nextDevice;
+        try { localStorage.setItem('guide-device', nextDevice); } catch (_) {}
+        document.querySelectorAll('[data-device-option]').forEach((button) => {
+          const active = button.dataset.deviceOption === nextDevice;
+          button.classList.toggle('active', active);
+          button.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+      };
+      const createIpadStepVisual = (stepIndex) => {
+        const visual = document.createElement('div');
+        visual.className = 'step-visual ipad-safari-visual';
+        visual.setAttribute('role', 'img');
+        visual.setAttribute('aria-label', ipadStepVisualCopy[stepIndex] || deviceCaptionCopy);
+        const stepScene = [
+          `<div class="ipad-safari-page">
+            <div class="ipad-web-card">
+              <div class="ipad-web-hero"></div>
+              <div class="ipad-web-lines">
+                <span class="ipad-web-line" style="width:92%"></span>
+                <span class="ipad-web-line" style="width:68%"></span>
+                <span class="ipad-web-line" style="width:86%"></span>
+              </div>
+              <div class="ipad-web-grid">
+                <span class="ipad-web-thumb"></span>
+                <span class="ipad-web-thumb"></span>
+                <span class="ipad-web-thumb"></span>
+              </div>
+            </div>
+          </div>`,
+          `<div class="ipad-safari-page">
+            <div class="ipad-extension-popover">
+              <div class="ipad-popover-title">Safari Extensions</div>
+              <div class="ipad-extension-row"><span>Content Blocker</span><span class="ipad-switch" aria-hidden="true"></span></div>
+              <div class="ipad-extension-row"><span>Safari Web Extension</span><span class="ipad-switch" aria-hidden="true"></span></div>
+            </div>
+          </div>`,
+          `<div class="ipad-safari-page">
+            <div class="ipad-protected-panel">
+              <div class="ipad-protected-badge">✓</div>
+              <div class="ipad-protected-title">Safari Protection Active</div>
+            </div>
+          </div>`
+        ][stepIndex] || '';
+        visual.innerHTML = `
+          <div class="ipad-safari-frame">
+            <div class="ipad-safari-status">
+              <span>iPadOS 26.6.1 · Safari</span>
+              <span>Wi-Fi · 100%</span>
+            </div>
+            <div class="ipad-safari-toolbar">
+              <div class="ipad-toolbar-side" aria-hidden="true">
+                <span class="ipad-toolbar-btn">▣</span>
+                <span class="ipad-toolbar-btn">‹</span>
+              </div>
+              <div class="ipad-address-bar">
+                <span class="ipad-address-icon" aria-hidden="true">
+                  <svg class="ipad-toolbar-glyph" viewBox="0 0 24 24"><rect x="6" y="5" width="12" height="14" rx="2"></rect><path d="M8.5 9h7M8.5 13h7M8.5 17h4"></path></svg>
+                </span>
+                <span class="ipad-domain">example.com</span>
+                <span aria-hidden="true" style="color:#ff4a46;font-weight:800;">⊘</span>
+                <span class="ipad-highlight-wrap" aria-hidden="true">
+                  <span class="ipad-highlight-target">
+                    <svg class="ipad-toolbar-glyph" viewBox="0 0 24 24"><path d="M9 4h5v4h2.5a2.5 2.5 0 1 1 0 5H14v5H9v-2.4a2.6 2.6 0 1 0-5.2 0V18H2V13h4.2a2.5 2.5 0 1 0 0-5H2V4h4"></path></svg>
+                  </span>
+                  <span class="ipad-highlight-ring"></span>
+                </span>
+                <span class="ipad-address-icon" aria-hidden="true">↻</span>
+              </div>
+              <div class="ipad-toolbar-side" aria-hidden="true">
+                <span class="ipad-toolbar-btn">⇧</span>
+                <span class="ipad-toolbar-btn">＋</span>
+                <span class="ipad-toolbar-btn">□</span>
+              </div>
+            </div>
+            ${stepScene}
+            <div class="ipad-visual-caption">${ipadStepVisualCopy[stepIndex] || deviceCaptionCopy}</div>
+          </div>`;
+        return visual;
+      };
       document.documentElement.lang = language === 'zh' ? 'zh-CN' : language;
       document.documentElement.dir = language === 'ar' ? 'rtl' : 'ltr';
-      document.title = text(content.title) + ' · Ad Blocker';
-      document.querySelector('#page-title').textContent = text(content.title);
-      document.querySelector('#page-subtitle').textContent = text(content.subtitle);
+      document.title = deviceText(text(content.title)) + ' · Ad Blocker';
+      document.querySelector('#page-title').textContent = deviceText(text(content.title));
+      document.querySelector('#page-subtitle').textContent = deviceText(text(content.subtitle));
       const versionNote = document.querySelector('#version-note');
-      versionNote.textContent = versionNoteCopy;
+      versionNote.textContent = deviceText(versionNoteForDevice);
       versionNote.hidden = pageKey !== 'ios';
-      document.querySelector('#notice-title').textContent = copy.noticeTitle;
-      document.querySelector('#notice-body').textContent = copy.noticeBody;
-      document.querySelector('#fallback-title').textContent = copy.fallbackTitle;
-      document.querySelector('#fallback-body').textContent = copy.fallbackBody;
-      document.querySelector('#done').textContent = doneCopy;
-      document.querySelector('#footer-label').textContent = copy.footer;
+      document.querySelector('#notice-title').textContent = deviceText(copy.noticeTitle);
+      document.querySelector('#notice-body').textContent = deviceText(copy.noticeBody);
+      document.querySelector('#fallback-title').textContent = deviceText(copy.fallbackTitle);
+      document.querySelector('#fallback-body').textContent = deviceText(copy.fallbackBody);
+      document.querySelector('#done').textContent = deviceText(doneCopy);
+      document.querySelector('#footer-label').textContent = deviceText(copy.footer);
       document.querySelector('#theme-light').textContent = copy.themeLight || 'Light';
       document.querySelector('#theme-dark').textContent = copy.themeDark || 'Dark';
+      applyDevice(device);
       document.querySelectorAll('[data-i18n]').forEach((node) => { node.textContent = copy[node.dataset.i18n]; });
       document.querySelector('#language-select').value = language;
       document.querySelector('#step-progress').textContent = `${content.steps.length} ${stepProgressCopy} ${guideUpdatedAt}`;
-      document.querySelector('#faq-title').textContent = faqCopy.title;
+      document.querySelector('#faq-title').textContent = deviceText(faqCopy.title);
       const faqItems = document.querySelector('#faq-items');
       faqCopy.items.forEach(([question, answer]) => {
         const detail = document.createElement('details');
-        detail.innerHTML = `<summary>${question}</summary><p>${answer}</p>`;
+        detail.innerHTML = `<summary>${deviceText(question)}</summary><p>${deviceText(answer)}</p>`;
         faqItems.appendChild(detail);
       });
-      document.querySelector('#after-setup-title').textContent = afterSetupCopy.title;
+      document.querySelector('#after-setup-title').textContent = deviceText(afterSetupCopy.title);
       const afterSetupList = document.querySelector('#after-setup-list');
       afterSetupCopy.items.forEach((item) => {
         const listItem = document.createElement('li');
-        listItem.textContent = item;
+        listItem.textContent = deviceText(item);
         afterSetupList.appendChild(listItem);
       });
 
@@ -745,19 +1137,23 @@
         const article = document.createElement('article');
         article.className = 'step';
         const translatedStep = localizedContent?.steps[index];
-        const title = translatedStep?.[0] || stepText(step[0], step[1], step[2]);
-        const body = withPageMenuGlyph(translatedStep?.[1] || stepText(step[3], step[4], step[4]));
+        const title = deviceText(translatedStep?.[0] || stepText(step[0], step[1], step[2]));
+        const body = withPageMenuGlyph(deviceText(translatedStep?.[1] || stepText(step[3], step[4], step[4])));
         article.innerHTML = `<div class="number">${index + 1}</div><div><h2>${title}</h2><p>${body}</p></div>`;
         if (pageKey === 'ios') {
-          const visual = document.createElement('img');
-          visual.className = 'step-visual';
-          visual.loading = index === 0 ? 'eager' : 'lazy';
-          if (index === 0) visual.fetchPriority = 'high';
-          const baseName = `step-${index + 1}-${['page-menu', 'extensions', 'protected'][index]}`;
-          visual.dataset.darkSrc = `guide_assets/${baseName}.png`;
-          visual.dataset.lightSrc = `guide_assets/${baseName}-light.png`;
-          visual.src = theme === 'dark' ? visual.dataset.darkSrc : visual.dataset.lightSrc;
-          visual.alt = `${stepText(step[0], step[1], step[2])} illustration`;
+          const visual = device === 'ipad'
+            ? createIpadStepVisual(index)
+            : document.createElement('img');
+          if (visual.tagName === 'IMG') {
+            visual.className = 'step-visual';
+            visual.loading = index === 0 ? 'eager' : 'lazy';
+            if (index === 0) visual.fetchPriority = 'high';
+            const baseName = `step-${index + 1}-${['page-menu', 'extensions', 'protected'][index]}`;
+            visual.dataset.darkSrc = `guide_assets/${baseName}.png`;
+            visual.dataset.lightSrc = `guide_assets/${baseName}-light.png`;
+            visual.src = theme === 'dark' ? visual.dataset.darkSrc : visual.dataset.lightSrc;
+            visual.alt = `${title} illustration`;
+          }
           article.querySelector('div:last-child').appendChild(visual);
         }
         steps.appendChild(article);
@@ -766,8 +1162,8 @@
       const nav = document.querySelector('#page-nav');
       Object.entries(copy.pages).forEach(([key, label]) => {
         const link = document.createElement('a');
-        link.href = `?page=${encodeURIComponent(key)}&lang=${language}`;
-        link.textContent = label;
+        link.href = `?page=${encodeURIComponent(key)}&lang=${language}&theme=${root.dataset.theme || theme}&device=${root.dataset.device || device}`;
+        link.textContent = deviceText(label);
         link.className = key === pageKey ? 'active' : '';
         link.setAttribute('aria-current', key === pageKey ? 'page' : 'false');
         nav.appendChild(link);
@@ -778,7 +1174,19 @@
         next.searchParams.set('lang', event.target.value);
         next.searchParams.set('page', pageKey);
         next.searchParams.set('theme', root.dataset.theme || theme);
+        next.searchParams.set('device', root.dataset.device || device);
         location.href = next.toString();
+      });
+      document.querySelectorAll('[data-device-option]').forEach((button) => {
+        button.addEventListener('click', () => {
+          const nextDevice = button.dataset.deviceOption;
+          applyDevice(nextDevice);
+          const next = new URL(location.href);
+          next.searchParams.set('device', nextDevice);
+          next.searchParams.set('theme', root.dataset.theme || theme);
+          history.replaceState({}, '', next.toString());
+          location.reload();
+        });
       });
       document.querySelectorAll('[data-theme-option]').forEach((button) => {
         button.addEventListener('click', () => {
@@ -786,6 +1194,7 @@
           applyTheme(nextTheme);
           const next = new URL(location.href);
           next.searchParams.set('theme', nextTheme);
+          next.searchParams.set('device', root.dataset.device || device);
           history.replaceState({}, '', next.toString());
         });
       });

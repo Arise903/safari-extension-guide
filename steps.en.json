@@ -1,0 +1,207 @@
+{
+  "source_video": "ScreenRecording_12-03-2026 16-10-09_1.MP4",
+  "duration_seconds": 106.316667,
+  "recording_date": "2026-12-03",
+  "notes": "Screenshots extracted from user recording. Highlights are HTML overlays; screenshots are not retouched. Timestamp is video-relative.",
+  "screenshots": [
+    {
+      "file": "screenshots/01-page-menu.jpg",
+      "timestamp": "00:21",
+      "caption": "Tap the page menu on the left of the address bar",
+      "highlight_percent": [
+        25.5,
+        90,
+        8.5,
+        6
+      ]
+    },
+    {
+      "file": "screenshots/02-manage-extensions.jpg",
+      "timestamp": "00:23",
+      "caption": "Tap Manage Extensions",
+      "highlight_percent": [
+        25,
+        80.5,
+        58,
+        6
+      ]
+    },
+    {
+      "file": "screenshots/03-enable-extensions.jpg",
+      "timestamp": "00:27",
+      "caption": "Turn on both switches, then tap the blue checkmark",
+      "highlight_percent": [
+        74,
+        69,
+        18,
+        12
+      ]
+    },
+    {
+      "file": "screenshots/04-allow-access.jpg",
+      "timestamp": "00:33",
+      "caption": "Select Always Allow…",
+      "highlight_percent": [
+        12,
+        62,
+        76,
+        7
+      ]
+    },
+    {
+      "file": "screenshots/05-access-scope.jpg",
+      "timestamp": "00:36",
+      "caption": "Choose access for this website or all websites",
+      "highlight_percent": [
+        12,
+        54,
+        76,
+        13.5
+      ]
+    },
+    {
+      "file": "screenshots/06-update-rules.jpg",
+      "timestamp": "00:43.5",
+      "caption": "Return to the app and tap Update Now",
+      "highlight_percent": [
+        7,
+        30,
+        86,
+        5.5
+      ]
+    },
+    {
+      "file": "screenshots/07-wait-for-rules.jpg",
+      "timestamp": "01:22.5",
+      "caption": "Wait for downloading, parsing and saving to finish",
+      "highlight_percent": [
+        7,
+        45,
+        86,
+        31
+      ]
+    },
+    {
+      "file": "screenshots/08-turn-on-protection.jpg",
+      "timestamp": "01:25.5",
+      "caption": "Tap the red power button to turn on protection",
+      "highlight_percent": [
+        78,
+        19.5,
+        16,
+        7
+      ]
+    },
+    {
+      "file": "screenshots/09-protection-ready.jpg",
+      "timestamp": "01:28.5",
+      "caption": "Look for the green shield and Safari filtering is active",
+      "highlight_percent": [
+        6,
+        16,
+        88,
+        13
+      ]
+    },
+    {
+      "file": "screenshots/10-refresh-safari.jpg",
+      "timestamp": "01:44",
+      "caption": "Return to Safari and reload the webpage",
+      "highlight_percent": [
+        68,
+        91,
+        8,
+        5
+      ]
+    },
+    {
+      "file": "screenshots/04a-open-companion.jpg",
+      "timestamp": "00:31",
+      "caption": "Open the page menu again and tap the companion extension",
+      "highlight_percent": [
+        26,
+        89,
+        56,
+        6
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "number": 1,
+      "title": "Open a webpage in Safari",
+      "instruction": "Open any regular webpage in Safari. Find the page menu beside the address bar; in this recording, it is on the left of the bottom address bar. You do not need to visit the website shown in the recording.",
+      "screenshots": [
+        "01-page-menu.jpg"
+      ],
+      "note": "The menu position varies with your iOS version and address bar layout. Look for the page menu icon beside the address bar."
+    },
+    {
+      "number": 2,
+      "title": "Open Manage Extensions",
+      "instruction": "Tap Manage Extensions in the page menu. On some iOS versions, choose Extensions first, then Manage Extensions.",
+      "screenshots": [
+        "02-manage-extensions.jpg"
+      ],
+      "note": ""
+    },
+    {
+      "number": 3,
+      "title": "Enable both app extensions",
+      "instruction": "Turn on Ad Blocker (the content blocker) and Ad Blocker Safari Companion (the companion extension). Then tap the blue checkmark in the upper-right corner. Look for this app’s red AD icon.",
+      "screenshots": [
+        "03-enable-extensions.jpg"
+      ],
+      "note": "The second switch is still gray in this screenshot, so it needs to be turned on. Extension names may vary by app version. Leave other apps’ switches as they are."
+    },
+    {
+      "number": 4,
+      "title": "Allow access to the websites you want to protect",
+      "instruction": "Back on the webpage, open the page menu again and tap Ad Blocker Safari Companion, shown with an orange warning icon. When the permission prompt appears, select Always Allow…, then choose the scope of access. Always Allow on This Website grants access to the current site; Always Allow on Every Website grants access to all sites.",
+      "screenshots": [
+        "04a-open-companion.jpg",
+        "04-allow-access.jpg",
+        "05-access-scope.jpg"
+      ],
+      "note": "Choose the scope that suits your needs. With access limited to the current website, companion features are authorized only on that site. Allow for One Day grants temporary access."
+    },
+    {
+      "number": 5,
+      "title": "Return to the app and update the rules",
+      "instruction": "Tap Update Now on the home screen. Wait for the download, parsing and saving stages to finish before continuing.",
+      "screenshots": [
+        "06-update-rules.jpg",
+        "07-wait-for-rules.jpg"
+      ],
+      "note": "A completed download does not mean the entire update is finished. If Save to System is still in progress, keep waiting. Rule counts in the screenshots are examples from this recording, not fixed values."
+    },
+    {
+      "number": 6,
+      "title": "Turn on protection in the app",
+      "instruction": "Once the rule update finishes, return to the Protect tab. Tap the red power button on the right and wait for the status to change.",
+      "screenshots": [
+        "08-turn-on-protection.jpg"
+      ],
+      "note": "Both the Safari extensions and the protection switch inside the app need to be enabled. Avoid tapping the button repeatedly while the status is changing."
+    },
+    {
+      "number": 7,
+      "title": "Confirm that protection is active",
+      "instruction": "A green shield and the message Safari filtering is active indicate that protection is active in the app.",
+      "screenshots": [
+        "09-protection-ready.jpg"
+      ],
+      "note": "If protection is still off, check both Safari extension switches and confirm that the rule update has finished. Return to the app and check again. An unknown status does not necessarily mean an extension is disabled."
+    },
+    {
+      "number": 8,
+      "title": "Return to Safari and reload the page",
+      "instruction": "Return to your Safari webpage and tap the reload button in the address bar. You can now continue browsing; this app does not need to stay in the foreground.",
+      "screenshots": [
+        "10-refresh-safari.jpg"
+      ],
+      "note": "The recording shows this webpage after reloading. Filtering results vary by website. This guide does not imply that ads inside other apps will also be blocked."
+    }
+  ],
+  "language": "en"
+}
